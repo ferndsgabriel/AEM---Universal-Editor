@@ -1,0 +1,5 @@
+{
+  "/[...slug]/page": "app/[...slug]/page.js",
+  "/api/universal-editor/model-definition/route": "app/api/universal-editor/model-definition/route.js",
+  "/page": "app/page.js"
+}

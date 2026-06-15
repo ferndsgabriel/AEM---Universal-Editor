@@ -1,0 +1,25 @@
+{
+  "name": "portal",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "npm run generate:registries",
+    "dev": "cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 next dev --port 3000",
+    "prebuild": "npm run generate:registries",
+    "build": "next build",
+    "generate:registries": "tsx scripts/generate-component-registries.ts"
+  },
+  "dependencies": {
+    "next": "16.1.7",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "cross-env": "^10.1.0",
+    "prettier": "^3",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

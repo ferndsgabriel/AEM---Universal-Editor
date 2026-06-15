@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Development/Projects/BradescoPortal-clone/project-next/src/frontend/components/html/common/sections/Hero/v1/mapper.ts"],"sourcesContent":["/**\r\n * Hero Section v1 — Mapper\r\n *\r\n * Transforma os dados brutos do AEM antes de chegar ao componente React.\r\n * Responsabilidades aqui:\r\n *   - normalização (strings vazias como fallback)\r\n *   - garantia de tipos (evita undefined onde o componente espera string)\r\n *\r\n * O campo `_path` é sempre passado diretamente (prop interna do resolver).\r\n */\r\nimport type { MapperFn } from \"@/common/types/registry\";\r\n\r\nconst mapHeroV1: MapperFn = (data) => ({\r\n  title: (data.title as string | undefined) ?? \"\",\r\n  subtitle: (data.subtitle as string | undefined) ?? \"\",\r\n  image: data.image as string | undefined,\r\n  // Propriedade interna — sempre repassada sem transformação\r\n  _path: data._path,\r\n});\r\n\r\nexport default mapHeroV1;\r\n"],"names":[],"mappings":"AAAA;;;;;;;;;CASC;;;;AAGD,MAAM,YAAsB,CAAC,OAAS,CAAC;QACrC,OAAO,AAAC,KAAK,KAAK,IAA2B;QAC7C,UAAU,AAAC,KAAK,QAAQ,IAA2B;QACnD,OAAO,KAAK,KAAK;QACjB,2DAA2D;QAC3D,OAAO,KAAK,KAAK;IACnB,CAAC;uCAEc"}}]
+}
